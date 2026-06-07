@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashutosh Singh — Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="copied-toast" id="toast">Email Copied!</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">AS.</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#experience" onclick="closeMobile()">Experience</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#education" onclick="closeMobile()">Education</a>
+  <a href="#contact" onclick="closeMobile()">Hire Me</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Available for Opportunities</div>
+    <h1 class="hero-name">
+      Ashutosh<br>
+      <span class="line2">Singh<span class="accent-word">.</span></span>
+    </h1>
+    <p class="hero-desc">
+      Computer Science student building <strong>real-world web applications</strong> with Flask, Python & modern frontend tech. Passionate about clean APIs and great user experiences.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num">2</div>
+      <div class="stat-label">Internships</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">4</div>
+      <div class="stat-label">Projects</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">9+</div>
+      <div class="stat-label">Skills</div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll to explore
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="reveal">
+      <div class="photo-wrapper">
+        <div class="photo-frame">
+          <img src="./profile.jpeg" alt="">
+        </div>
+        <div class="photo-accent-line"></div>
+        <div class="photo-accent-line2"></div>
+        <div class="photo-badge">📍 Lucknow, India</div>
+      </div>
+    </div>
+        <div class="reveal reveal-delay-1">
+      <p class="about-text">
+        I'm a <strong>Computer Science & Engineering student</strong> from Lucknow, India — driven by curiosity and a love for building things that actually work. From designing backend APIs to crafting responsive interfaces, I bring a full-stack perspective to every project.
+        <br><br>
+        Currently seeking opportunities where I can contribute meaningfully, learn fast, and grow alongside <strong>a team that builds with purpose</strong>.
+      </p>
+      <div class="about-contact">
+        <div class="contact-item">
+          <div class="icon">📍</div>
+          <span>Lucknow, Uttar Pradesh, India — 226020</span>
+        </div>
+        <div class="contact-item">
+          <div class="icon">📞</div>
+          <a href="tel:+919335435638">+91-9335435638</a>
+        </div>
+        <div class="contact-item">
+          <div class="icon">✉️</div>
+          <a href="mailto:ashutoshsingh50390@gmail.com">ashutoshsingh50390@gmail.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <div style="background:var(--surface); border:1px solid var(--border); border-radius:4px; padding:2rem; font-size:0.82rem; line-height:2; color:var(--muted);">
+        <div style="font-family:'Syne',sans-serif; font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem;">Quick Profile</div>
+        <div style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border); padding-bottom:0.8rem; margin-bottom:0.8rem;">
+          <span>Degree</span><span style="color:var(--text)">B.Tech — CSE</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border); padding-bottom:0.8rem; margin-bottom:0.8rem;">
+          <span>CGPA</span><span style="color:var(--accent);font-family:'Syne',sans-serif;font-weight:700;">7.8</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border); padding-bottom:0.8rem; margin-bottom:0.8rem;">
+          <span>Focus</span><span style="color:var(--text)">Full-Stack Dev</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border); padding-bottom:0.8rem; margin-bottom:0.8rem;">
+          <span>Backend</span><span style="color:var(--text)">Python / Flask</span>
+        </div>
+        <div style="display:flex; justify-content:space-between;">
+          <span>Status</span>
+          <span style="color:var(--accent); display:flex; align-items:center; gap:0.4rem;">
+            <span style="width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulse 2s infinite;display:inline-block;"></span>
+            Open to Work
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:var(--surface); border-top:1px solid var(--border); border-bottom:1px solid var(--border); max-width:100%; padding:6rem 0;">
+  <div style="max-width:1200px; margin:0 auto; padding:0 3rem;">
+    <div class="section-header reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal reveal-delay-1"><span class="skill-icon">☕</span><span class="skill-name">Java</span></div>
+      <div class="skill-card reveal reveal-delay-1"><span class="skill-icon">🐍</span><span class="skill-name">Python</span></div>
+      <div class="skill-card reveal reveal-delay-2"><span class="skill-icon">🔷</span><span class="skill-name">OOP</span></div>
+      <div class="skill-card reveal reveal-delay-2"><span class="skill-icon">🌐</span><span class="skill-name">HTML</span></div>
+      <div class="skill-card reveal reveal-delay-2"><span class="skill-icon">🎨</span><span class="skill-name">CSS</span></div>
+      <div class="skill-card reveal reveal-delay-3"><span class="skill-icon">⚡</span><span class="skill-name">JavaScript</span></div>
+      <div class="skill-card reveal reveal-delay-3"><span class="skill-icon">🗄️</span><span class="skill-name">SQL</span></div>
+      <div class="skill-card reveal reveal-delay-3"><span class="skill-icon">🔧</span><span class="skill-name">Problem Solving</span></div>
+      <div class="skill-card reveal reveal-delay-4"><span class="skill-icon">🦊</span><span class="skill-name">GitLab</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="max-width:1200px; margin:0 auto; padding:6rem 3rem;">
+  <div class="section-header reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Experience</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="exp-list">
+    <div class="exp-item reveal">
+      <div class="exp-meta">
+        <div class="exp-company">SRDT Pvt. Ltd.</div>
+        <div class="exp-role">Software Development Intern</div>
+        <div class="exp-type">Flask / Python</div>
+      </div>
+      <div class="exp-body">
+        <div class="exp-title">Full-Stack Web Development with Flask</div>
+        <ul class="exp-points">
+          <li>Developed and deployed RESTful web applications using Flask and Python</li>
+          <li>Designed backend APIs and handled database integration for dynamic data processing</li>
+          <li>Improved application performance by optimizing server-side logic</li>
+          <li>Collaborated with team members to debug, test, and enhance application features</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-meta">
+        <div class="exp-company">Larsen & Toubro</div>
+        <div class="exp-role">Intern — Mobile & APIs</div>
+        <div class="exp-type">Mobile / UI/UX</div>
+      </div>
+      <div class="exp-body">
+        <div class="exp-title">Mobile Application & API Integration at L&T</div>
+        <ul class="exp-points">
+          <li>Built and tested mobile application features for real-world use cases</li>
+          <li>Worked on UI/UX improvements to enhance user experience</li>
+          <li>Integrated APIs and ensured smooth data flow within the application</li>
+          <li>Participated in debugging, testing, and deployment processes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="background:var(--surface); border-top:1px solid var(--border); border-bottom:1px solid var(--border); max-width:100%; padding:6rem 0;">
+  <div style="max-width:1200px; margin:0 auto; padding:0 3rem;">
+    <div class="section-header reveal">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-num">Project 01</div>
+        <div class="project-title">Calculator</div>
+        <div class="project-team">Team Size: 1 · Solo Project</div>
+        <p class="project-desc">A functional web calculator built as part of a Codsoft internship task. Clean UI implementation using pure HTML, CSS, and JavaScript with full arithmetic operations.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <a href="https://calculator-2c0b54.netlify.app/" target="_blank" class="project-link">Live Demo →</a>
+      </div>
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-num">Project 02</div>
+        <div class="project-title">Veerangana Desktop Site</div>
+        <div class="project-team">Team Size: 2 · Ideafest Hackathon</div>
+        <p class="project-desc">A responsive desktop website built during the Ideafest Hackathon at college. Focused on clean design and optimized layout using modern web technologies.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+        <a href="https://veerangana-app.netlify.app/" target="_blank" class="project-link">Live Demo →</a>
+      </div>
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-num">Project 03</div>
+        <div class="project-title">Zomato Data Analysis</div>
+        <div class="project-team">Team Size: 2 · Data Science</div>
+        <p class="project-desc">Exploratory data analysis on Zomato restaurant datasets. Performed data cleaning, visualization, and statistical analysis using Python libraries to extract insights.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span><span class="tag">EDA</span><span class="tag">Data Science</span><span class="tag">Visualization</span>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-4">
+        <div class="project-num">Project 04</div>
+        <div class="project-title">Billing Software for Desktop</div>
+        <div class="project-team">Team Size: 1 · Full-Stack App</div>
+        <p class="project-desc">A desktop billing application with product entry, invoice generation and management. Built with Flask backend and a clean HTML/CSS/Python frontend.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Python</span><span class="tag">Flask</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" style="max-width:1200px; margin:0 auto; padding:6rem 3rem;">
+  <div class="section-header reveal">
+    <span class="section-num">05</span>
+    <h2 class="section-title">Education</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="edu-list">
+    <div class="edu-card reveal">
+      <div>
+        <div class="edu-school">Shri Ramswaroop Memorial College of Engineering & Management</div>
+        <div class="edu-degree">B.Tech — Computer Science & Engineering</div>
+      </div>
+      <div>
+        <div class="edu-score">7.8</div>
+        <div class="edu-score-label">CGPA</div>
+      </div>
+    </div>
+    <div class="edu-card reveal reveal-delay-1">
+      <div>
+        <div class="edu-school">Lucknow Public College</div>
+        <div class="edu-degree">12th Grade — ICSE</div>
+      </div>
+      <div>
+        <div class="edu-score">82</div>
+        <div class="edu-score-label">Score %</div>
+      </div>
+    </div>
+    <div class="edu-card reveal reveal-delay-2">
+      <div>
+        <div class="edu-school">Don Bosco High School, Mahmudabad</div>
+        <div class="edu-degree">10th Grade — CISCE</div>
+      </div>
+      <div>
+        <div class="edu-score">92</div>
+        <div class="edu-score-label">Score %</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="max-width:1200px; margin:0 auto; padding:0 3rem 6rem;">
+  <div class="contact-section reveal">
+    <div class="contact-heading">Let's Build<br>Something.</div>
+    <p class="contact-sub">Open to internships, collaborations, and full-time roles.</p>
+    <a href="mailto:ashutoshsingh50390@gmail.com" class="contact-email" onclick="copyEmail(event)">
+      ✉ &nbsp; ashutoshsingh50390@gmail.com
+    </a>
+    <div class="contact-social" style="margin-top:1.5rem;">
+      <a href="tel:+919335435638" class="social-btn">📞 Call</a>
+      <a href="https://calculator-2c0b54.netlify.app/" target="_blank" class="social-btn">🔗 Projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>© 2025 Ashutosh Singh</span>
+  <span>Designed & Developed with ♥ from Lucknow</span>
+  <span>B.Tech CSE · India</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
